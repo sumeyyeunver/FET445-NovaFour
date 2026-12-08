@@ -1,0 +1,2 @@
+model,best_params,roc_auc_mean,roc_auc_std,pr_auc_upf_mean,pr_auc_upf_std,pr_auc_non_upf_mean,pr_auc_non_upf_std,f1_macro_mean,f1_macro_std,balanced_accuracy_mean,balanced_accuracy_std,fit_time_s
+k-NN,"{""model__n_neighbors"": 15, ""model__weights"": ""distance""}",0.8612260356629274,0.0012940137433490792,0.9042862023063041,0.0017320040804654861,0.7957147497882189,0.0029464058512830506,0.776003496030322,0.001763457092014283,0.7674007746090802,0.001706538111670253,0.6128218173980713

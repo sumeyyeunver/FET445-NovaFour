@@ -1,0 +1,2 @@
+model,best_params,roc_auc_mean,roc_auc_std,pr_auc_upf_mean,pr_auc_upf_std,pr_auc_non_upf_mean,pr_auc_non_upf_std,f1_macro_mean,f1_macro_std,balanced_accuracy_mean,balanced_accuracy_std,fit_time_s
+Karar ağacı,"{""model__class_weight"": null, ""model__max_depth"": 20, ""model__min_samples_leaf"": 50}",0.8688776044187462,0.0016981960798468432,0.9088134642997355,0.0022498097411136385,0.8110267504341119,0.0018054216755500584,0.7858613337973333,0.0015452442133232509,0.7789504223010157,0.002067924764052721,1.9273177146911622

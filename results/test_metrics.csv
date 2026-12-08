@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc_upf,pr_auc_non_upf,f1_macro,balanced_accuracy,recall_upf,recall_non_upf,precision_upf,precision_non_upf
+Baseline (çoğunluk),0.5,0.642,0.358,0.391,0.5,1.0,0.0,0.642,0.0
+Lojistik regresyon,0.828,0.886,0.746,0.743,0.733,0.88,0.587,0.793,0.731
+k-NN,0.867,0.906,0.804,0.783,0.774,0.892,0.657,0.823,0.771
+Karar ağacı,0.898,0.93,0.853,0.819,0.811,0.905,0.716,0.851,0.808

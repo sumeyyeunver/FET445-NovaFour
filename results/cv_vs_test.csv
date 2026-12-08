@@ -1,0 +1,5 @@
+model,CV makro F1,Test makro F1,fark
+Baseline (çoğunluk),0.391,0.391,0.0
+Lojistik regresyon,0.739,0.743,0.004
+k-NN,0.776,0.783,0.007
+Karar ağacı,0.786,0.819,0.033

@@ -1,0 +1,7 @@
+{
+  "tree": {
+    "model__class_weight": null,
+    "model__max_depth": 20,
+    "model__min_samples_leaf": 50
+  }
+}

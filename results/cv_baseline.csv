@@ -1,0 +1,2 @@
+model,best_params,roc_auc_mean,roc_auc_std,pr_auc_upf_mean,pr_auc_upf_std,pr_auc_non_upf_mean,pr_auc_non_upf_std,f1_macro_mean,f1_macro_std,balanced_accuracy_mean,balanced_accuracy_std,fit_time_s
+Baseline (çoğunluk),-,0.5,0.0,0.64198,2.4494897427829084e-05,0.35802000000000006,2.449489742782908e-05,0.3909791835329631,9.085368448127716e-06,0.5,0.0,0.4688514232635498
