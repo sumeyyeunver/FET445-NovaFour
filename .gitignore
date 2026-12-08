@@ -1,0 +1,15 @@
+# Büyük veri ve modeller GitHub'a yüklenmez (100 MB sınırı)
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+!data/raw/DOWNLOAD_DATE.txt
+!**/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
