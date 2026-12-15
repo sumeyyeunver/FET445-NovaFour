@@ -25,6 +25,22 @@ N_SPLITS = 5              # tabakalı k-katlı çapraz doğrulama
 CHUNKSIZE = 200_000       # ham dosya kaç satırlık parçalarla okunacak
 CV_SAMPLE_SIZE = 100_000  # tüm modellerin karşılaştırıldığı ortak CV örneklemi (eğitimden)
 KNN_FIT_SIZE = 100_000    # k-NN son modeli bu kadar eğitim satırıyla kurulur (hesap maliyeti)
+CACHE_DIR = ROOT / "models" / "cache"   # Pipeline önbelleği: aynı katmanda ön işleme tekrar hesaplanmaz
+
+# ---------------------------------------------------------------- Ortak değerlendirme protokolü
+# Tüm üyeler aynı 4 ölçütü kullanır; birincil ölçüt makro F1.
+PRIMARY_METRIC = "f1_macro"
+METRIC_LABELS = {
+    "f1_macro": "Makro F1",
+    "balanced_accuracy": "Dengeli doğruluk",
+    "roc_auc": "ROC AUC",
+    "pr_auc_minority": "PR-AUC (NOVA 1–3)",
+}
+# Üyelerin bireysel modelleme yolları (rapordaki ekip tablosu için)
+MEMBERS = {
+    "Sümeyye Nur Ünver": "Filtre: ANOVA F (SelectKBest)",
+    "Hayrunnisa Akhan": "Gömülü: L1 lojistik regresyon (SelectFromModel)",
+}
 
 # ---------------------------------------------------------------- Ham dosyadan okunacak sütunlar
 # Sızıntı önlemi: içindekiler metni, katkı maddeleri, NOVA etiketleri, Nutri-Score ve
