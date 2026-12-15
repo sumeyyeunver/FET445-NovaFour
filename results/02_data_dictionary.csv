@@ -1,0 +1,50 @@
+ad,açıklama,tür,birim / kategoriler,eksik %,rol
+code,Barkod,metin,-,0.0,kimlik (yalnızca tekrar temizliği)
+nova_group,NOVA işlenme grubu,sıralı,1–4,0.0,hedefin kaynağı
+y,Ultra işlenmiş mi? (NOVA 4 = 1),ikili,0 / 1,0.0,hedef
+energy-kcal_100g,Enerji,sayısal,kcal / 100 g,2.2,öznitelik
+fat_100g,Toplam yağ,sayısal,g / 100 g,1.5,öznitelik
+saturated-fat_100g,Doymuş yağ,sayısal,g / 100 g,6.4,öznitelik
+carbohydrates_100g,Karbonhidrat,sayısal,g / 100 g,2.2,öznitelik
+sugars_100g,Şeker,sayısal,g / 100 g,4.1,öznitelik
+fiber_100g,Lif,sayısal,g / 100 g,24.7,öznitelik
+proteins_100g,Protein,sayısal,g / 100 g,1.2,öznitelik
+salt_100g,Tuz,sayısal,g / 100 g,3.4,öznitelik
+product_quantity,Ambalaj miktarı,sayısal,g veya ml,42.2,öznitelik
+serving_quantity,Porsiyon miktarı,sayısal,g veya ml,40.9,öznitelik
+sugar_carb_ratio,Şeker / karbonhidrat (türetilmiş),sayısal,0–1,12.1,öznitelik
+satfat_fat_ratio,Doymuş yağ / toplam yağ (türetilmiş),sayısal,0–1,21.0,öznitelik
+n_missing_nutrients,Boş besin değeri sayısı (türetilmiş),sayısal,0–7,0.0,öznitelik
+n_countries,Satıldığı ülke sayısı (türetilmiş),sayısal,sayım,0.0,öznitelik
+n_labels,Etiket ibaresi sayısı (türetilmiş),sayısal,sayım,0.0,öznitelik
+is_organic,Organik ibaresi (türetilmiş),ikili,0 / 1,0.0,öznitelik
+is_vegan,Vegan ibaresi (türetilmiş),ikili,0 / 1,0.0,öznitelik
+pnns_groups_1,Genel ürün grubu (PNNS),kategorik,11 düzey,26.2,öznitelik
+pnns_groups_2,Alt ürün grubu (PNNS),kategorik,42 düzey,26.2,öznitelik
+primary_country,Birincil satış ülkesi (countries_tags'ten),kategorik,257 düzey,0.3,öznitelik
+brand_main,Ana marka (brands'ten),kategorik,"123,629 düzey",15.5,öznitelik
+brands,Ham marka listesi,metin,-,15.5,yardımcı (brand_main türetildi)
+countries_tags,Ham ülke listesi,metin,-,0.3,yardımcı (ülke öznitelikleri türetildi)
+labels_tags,Ham etiket ibareleri,metin,-,55.3,yardımcı (etiket öznitelikleri türetildi)
+ingredients_text,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+ingredients_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+ingredients_analysis_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+additives_n,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+additives,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+additives_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+additives_en,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nova_groups,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nova_groups_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nutriscore_score,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nutriscore_grade,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nutrition-score-fr_100g,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+ecoscore_score,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+ecoscore_grade,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+environmental_score_score,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+environmental_score_grade,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+nutrient_levels_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+categories,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+categories_tags,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+categories_en,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+main_category,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)
+main_category_en,Hedefi doğrudan ya da dolaylı belirleyen alan,-,-,okunmadı,dışarıda bırakıldı (sızıntı)

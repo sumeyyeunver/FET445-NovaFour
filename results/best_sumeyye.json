@@ -1,0 +1,25 @@
+{
+  "member": "S\u00fcmeyye Nur \u00dcnver",
+  "best_model": "Rastgele orman",
+  "subset": "ANOVA F (k=80)",
+  "params": {
+    "Lojistik regresyon": {
+      "model__C": 10,
+      "model__class_weight": null
+    },
+    "k-NN": {
+      "model__n_neighbors": 15,
+      "model__weights": "distance"
+    },
+    "Rastgele orman": {
+      "model__class_weight": "balanced",
+      "model__max_features": 0.3,
+      "model__min_samples_leaf": 10
+    },
+    "Extra Trees": {
+      "model__class_weight": "balanced",
+      "model__max_features": 0.3,
+      "model__min_samples_leaf": 10
+    }
+  }
+}
