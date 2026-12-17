@@ -1,2 +1,2 @@
 model,StratifiedKFold makro F1,GroupKFold (marka) makro F1,fark
-LightGBM (Hayrunnisa Akhan),0.822 ± 0.004,0.820 ± 0.001,-0.002
+LightGBM (Hayrunnisa Akhan),0.824 ± 0.002,0.821 ± 0.004,-0.003

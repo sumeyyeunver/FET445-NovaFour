@@ -3,7 +3,6 @@ Sümeyye Nur Ünver · Rastgele orman: öznitelik seçimi makro F1'i -0.006 dü�
 Sümeyye Nur Ünver · Lojistik regresyon: class_weight='balanced' denendi ama makro F1'i artırmadığı için seçilmedi.
 Hayrunnisa Akhan · Karar ağacı: class_weight='balanced' denendi ama makro F1'i artırmadığı için seçilmedi.
 Hayrunnisa Akhan · LightGBM: class_weight='balanced' denendi ama makro F1'i artırmadığı için seçilmedi.
-Hayrunnisa Akhan · HistGradientBoosting: class_weight='balanced' denendi ama makro F1'i artırmadığı için seçilmedi.
-Sümeyye Nur Ünver · Lojistik regresyon: en iyi modelin 0.083 gerisinde kaldı.
-Hayrunnisa Akhan · Naive Bayes: en iyi modelin 0.109 gerisinde kaldı.
-Markaya göre gruplanmış doğrulama sonucu -0.002 değiştirdi.
+Sümeyye Nur Ünver · Lojistik regresyon: en iyi modelin 0.085 gerisinde kaldı.
+Hayrunnisa Akhan · Naive Bayes: en iyi modelin 0.114 gerisinde kaldı.
+Markaya göre gruplanmış doğrulama sonucu -0.003 değiştirdi.

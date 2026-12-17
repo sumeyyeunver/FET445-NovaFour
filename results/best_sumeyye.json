@@ -4,7 +4,7 @@
   "subset": "ANOVA F (k=80)",
   "params": {
     "Lojistik regresyon": {
-      "model__C": 10,
+      "model__C": 1,
       "model__class_weight": null
     },
     "k-NN": {

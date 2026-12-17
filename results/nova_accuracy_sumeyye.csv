@@ -1,0 +1,6 @@
+model,NOVA 1,NOVA 2,NOVA 3,NOVA 4,NOVA 1–3 (az işlenmiş),Genel doğruluk
+Kukla (çoğunluk),0.0,0.0,0.0,100.0,0.0,64.2
+Lojistik regresyon,72.2,73.6,46.6,87.8,58.6,77.4
+k-NN,78.7,85.9,53.3,88.7,66.0,80.6
+Rastgele orman,93.9,95.0,71.8,86.3,82.2,84.9
+Extra Trees,92.9,94.2,69.5,85.4,80.5,83.6

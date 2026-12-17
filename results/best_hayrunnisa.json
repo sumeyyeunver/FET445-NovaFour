@@ -1,7 +1,7 @@
 {
   "member": "Hayrunnisa Akhan",
   "best_model": "LightGBM",
-  "subset": "L1 g\u00f6m\u00fcl\u00fc (C=0.01, 56 s\u00fctun)",
+  "subset": "L1 g\u00f6m\u00fcl\u00fc (C=0.03, 79 s\u00fctun)",
   "params": {
     "Karar a\u011fac\u0131": {
       "model__class_weight": null,
@@ -9,7 +9,7 @@
       "model__min_samples_leaf": 50
     },
     "Naive Bayes": {
-      "model__var_smoothing": 1e-09
+      "model__var_smoothing": 0.001
     },
     "LightGBM": {
       "model__class_weight": null,
@@ -17,7 +17,7 @@
       "model__num_leaves": 63
     },
     "HistGradientBoosting": {
-      "model__class_weight": null,
+      "model__class_weight": "balanced",
       "model__learning_rate": 0.1,
       "model__max_leaf_nodes": 63
     }

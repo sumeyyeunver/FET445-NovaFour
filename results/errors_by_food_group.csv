@@ -1,13 +1,13 @@
-pnns_groups_1,ürün,UPF oranı,makro F1,dengeli doğruluk,hata oranı
-alcoholic beverages,1086.0,0.373,0.753,0.745,0.223
-composite foods,11392.0,0.778,0.648,0.626,0.188
-salty snacks,7333.0,0.446,0.813,0.813,0.185
-cereals and potatoes,21937.0,0.486,0.826,0.826,0.174
-fat and sauces,17719.0,0.43,0.826,0.827,0.172
-fish meat eggs,15850.0,0.608,0.824,0.817,0.163
-milk and dairy products,18641.0,0.577,0.841,0.842,0.156
-fruits and vegetables,10687.0,0.203,0.717,0.686,0.151
-beverages,19242.0,0.658,0.838,0.834,0.144
-,56884.0,0.762,0.777,0.749,0.143
-baby foods,654.0,0.408,0.876,0.871,0.118
-sugary snacks,35914.0,0.831,0.813,0.77,0.089
+pnns_groups_1,ürün,az işlenmiş oranı,makro F1,dengeli doğruluk,hata oranı
+alcoholic beverages,1114.0,0.611,0.736,0.728,0.234
+salty snacks,7345.0,0.548,0.797,0.796,0.201
+composite foods,11511.0,0.228,0.653,0.63,0.189
+fat and sauces,17957.0,0.57,0.823,0.824,0.175
+cereals and potatoes,21776.0,0.511,0.827,0.827,0.173
+fish meat eggs,15918.0,0.392,0.83,0.824,0.158
+beverages,19291.0,0.349,0.826,0.822,0.156
+milk and dairy products,18775.0,0.418,0.841,0.843,0.156
+fruits and vegetables,10899.0,0.795,0.715,0.682,0.152
+,56454.0,0.236,0.773,0.744,0.144
+baby foods,654.0,0.63,0.897,0.893,0.095
+sugary snacks,35645.0,0.166,0.807,0.763,0.091

@@ -1,57 +1,80 @@
 ,L1 katsayısı
-pnns_groups_2_artificially sweetened beverages,2.881
-pnns_groups_1_fruits and vegetables,-1.402
-pnns_groups_2_sweetened beverages,1.222
-pnns_groups_2_fruit juices,-1.194
-pnns_groups_2_ice cream,1.166
-pnns_groups_2_fats,-1.081
-pnns_groups_1_sugary snacks,0.947
-pnns_groups_2_cereals,-0.927
-pnns_groups_2_cheese,-0.918
-pnns_groups_2_unknown,0.854
-pnns_groups_2_processed meat,0.762
-pnns_groups_1_composite foods,0.709
-pnns_groups_2_legumes,-0.553
-is_organic,-0.452
-pnns_groups_2_fish and seafood,-0.444
-pnns_groups_2_nuts,-0.395
-pnns_groups_2_biscuits and cakes,0.376
-missingindicator_satfat_fat_ratio,-0.306
-pnns_groups_2_bread,0.295
-missingindicator_sugar_carb_ratio,-0.288
-pnns_groups_2_sweets,-0.288
-pnns_groups_2_plant-based milk substitutes,0.274
-satfat_fat_ratio,0.213
-fiber_100g,-0.208
-primary_country_italy,-0.191
-pnns_groups_2_meat,0.191
-missingindicator_serving_quantity,-0.189
-missingindicator_fiber_100g,0.164
-sugars_100g,0.16
-pnns_groups_2_salty and fatty products,-0.134
-pnns_groups_2_appetizers,0.124
-fat_100g,-0.119
-pnns_groups_1_salty snacks,-0.114
-carbohydrates_100g,0.096
-pnns_groups_2_milk and yogurt,-0.09
-missingindicator_saturated-fat_100g,0.09
-missingindicator_carbohydrates_100g,0.084
-pnns_groups_2_dressings and sauces,0.081
-missingindicator_proteins_100g,-0.081
-missingindicator_product_quantity,0.068
-primary_country_united-states,0.067
-missingindicator_sugars_100g,0.066
-pnns_groups_2_vegetables,-0.066
-product_quantity,-0.063
-primary_country_infrequent_sklearn,0.056
-n_labels,0.047
-brand_main_unknown,-0.034
-missingindicator_fat_100g,-0.033
-primary_country_belgium,0.03
-sugar_carb_ratio,-0.029
-proteins_100g,-0.026
-primary_country_netherlands,0.017
-energy-kcal_100g,-0.007
-n_countries,-0.005
-serving_quantity,0.003
-salt_100g,-0.003
+pnns_groups_2_artificially sweetened beverages,-4.049
+pnns_groups_2_ice cream,-2.154
+pnns_groups_2_fruit juices,1.789
+pnns_groups_2_processed meat,-1.555
+pnns_groups_2_sweetened beverages,-1.456
+pnns_groups_1_sugary snacks,-1.287
+pnns_groups_2_fats,1.252
+pnns_groups_1_fruits and vegetables,1.185
+pnns_groups_2_meat,-0.937
+pnns_groups_2_cheese,0.91
+pnns_groups_2_cereals,0.869
+pnns_groups_1_composite foods,-0.859
+pnns_groups_2_nuts,0.788
+pnns_groups_2_unknown,-0.744
+pnns_groups_2_legumes,0.693
+pnns_groups_2_plant-based milk substitutes,-0.656
+pnns_groups_2_bread,-0.649
+pnns_groups_2_salty and fatty products,0.554
+pnns_groups_2_sweets,0.541
+pnns_groups_1_fish meat eggs,0.495
+pnns_groups_2_dairy desserts,-0.48
+brand_main_nestlé,-0.476
+is_organic,0.462
+primary_country_italy,0.388
+missingindicator_satfat_fat_ratio,0.349
+pnns_groups_2_breakfast cereals,-0.313
+pnns_groups_2_dressings and sauces,-0.289
+primary_country_netherlands,-0.282
+missingindicator_sugar_carb_ratio,0.275
+primary_country_belgium,-0.267
+primary_country_canada,-0.256
+pnns_groups_1_unknown,-0.256
+pnns_groups_2_appetizers,-0.244
+satfat_fat_ratio,-0.225
+pnns_groups_2_vegetables,0.223
+pnns_groups_2_biscuits and cakes,-0.22
+fiber_100g,0.219
+pnns_groups_2_unsweetened beverages,0.184
+missingindicator_fiber_100g,-0.184
+missingindicator_serving_quantity,0.18
+primary_country_india,0.173
+pnns_groups_2_potatoes,-0.156
+brand_main_carrefour,-0.154
+brand_main_u,-0.14
+brand_main_unknown,0.136
+sugars_100g,-0.131
+primary_country_united-states,-0.127
+carbohydrates_100g,-0.125
+pnns_groups_2_milk and yogurt,0.119
+primary_country_spain,0.118
+missingindicator_carbohydrates_100g,-0.108
+product_quantity,0.102
+missingindicator_proteins_100g,0.094
+missingindicator_saturated-fat_100g,-0.094
+primary_country_norway,-0.089
+primary_country_infrequent_sklearn,-0.08
+primary_country_switzerland,-0.069
+missingindicator_product_quantity,-0.068
+energy-kcal_100g,0.068
+fat_100g,0.066
+missingindicator_sugars_100g,-0.064
+primary_country_bulgaria,0.063
+pnns_groups_1_cereals and potatoes,-0.053
+proteins_100g,0.034
+n_labels,-0.033
+pnns_groups_1_salty snacks,0.03
+n_countries,0.025
+salt_100g,0.023
+primary_country_united-kingdom,0.021
+saturated-fat_100g,0.019
+missingindicator_fat_100g,0.018
+serving_quantity,-0.015
+missingindicator_energy-kcal_100g,0.013
+is_vegan,0.012
+pnns_groups_2_one-dish meals,0.011
+sugar_carb_ratio,0.007
+primary_country_germany,0.004
+missingindicator_salt_100g,-0.002
+primary_country_austria,0.002
