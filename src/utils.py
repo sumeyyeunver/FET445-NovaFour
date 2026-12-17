@@ -85,9 +85,8 @@ def build_preprocessor(num_features=None, cat_features=None, min_frequency=500, 
 
 # ---------------------------------------------------------------- Ortak değerlendirme protokolü
 def _pr_auc_minority(y_true, y_proba_pos):
-    """Azınlık sınıfının (NOVA 1–3, y=0) PR-AUC'si."""
-    y_true = np.asarray(y_true)
-    return average_precision_score(1 - y_true, 1 - np.asarray(y_proba_pos))
+    """Pozitif ve azınlık sınıf olan az işlenmiş ürünlerin (NOVA 1–3, y=1) PR-AUC'si."""
+    return average_precision_score(np.asarray(y_true), np.asarray(y_proba_pos))
 
 
 # Tüm üyelerin kullandığı 4 ölçüt (birincil: makro F1)
@@ -179,7 +178,7 @@ def selected_columns(fitted_pipe):
 
 
 def test_scores(model, X_te, y_te):
-    """Son modelin test kümesindeki 4 ortak ölçütü + azınlık sınıfı duyarlılığı."""
+    """Son modelin test kümesindeki 4 ortak ölçütü + az işlenmiş sınıfın (y=1) duyarlılığı."""
     p = model.predict_proba(X_te)[:, 1]
     yhat = (p >= 0.5).astype(int)
     y_te = np.asarray(y_te)
@@ -187,7 +186,7 @@ def test_scores(model, X_te, y_te):
                "balanced_accuracy": balanced_accuracy_score(y_te, yhat),
                "roc_auc": roc_auc_score(y_te, p),
                "pr_auc_minority": _pr_auc_minority(y_te, p),
-               "recall_minority": recall_score(1 - y_te, 1 - yhat)}
+               "recall_minority": recall_score(y_te, yhat)}
 
 
 def comparison_table(df):
@@ -239,4 +238,22 @@ def fmt_mean_std(df):
     out = df[["model"]].copy()
     for m in METRICS:
         out[m] = df[f"{m}_mean"].map("{:.3f}".format) + " ± " + df[f"{m}_std"].map("{:.3f}".format)
+    return out
+
+
+def nova_accuracy(nova, y_true, probas, threshold=0.5):
+    """NOVA gruplarına göre doğruluk (%): her gruptaki ürünlerin yüzde kaçı doğru sınıflandı.
+    NOVA 1–3 ürünleri 'az işlenmiş' (y=1), NOVA 4 ürünleri 'ultra işlenmiş' (y=0) dendiğinde doğrudur."""
+    nova, y_true = np.asarray(nova), np.asarray(y_true)
+    rows = {}
+    for name, p in probas.items():
+        correct = (np.asarray(p) >= threshold).astype(int) == y_true
+        r = {f"NOVA {g}": 100 * correct[nova == g].mean() for g in (1, 2, 3, 4)}
+        r["NOVA 1–3 (az işlenmiş)"] = 100 * correct[nova <= 3].mean()
+        r["Genel doğruluk"] = 100 * correct.mean()
+        rows[name] = r
+    out = pd.DataFrame(rows).T.round(1)
+    out.index.name = "model"
+    counts = pd.Series({f"NOVA {g}": int((nova == g).sum()) for g in (1, 2, 3, 4)})
+    out.attrs["counts"] = counts
     return out

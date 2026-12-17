@@ -34,7 +34,7 @@ METRIC_LABELS = {
     "f1_macro": "Makro F1",
     "balanced_accuracy": "Dengeli doğruluk",
     "roc_auc": "ROC AUC",
-    "pr_auc_minority": "PR-AUC (NOVA 1–3)",
+    "pr_auc_minority": "PR-AUC (az işlenmiş)",
 }
 # Üyelerin bireysel modelleme yolları (rapordaki ekip tablosu için)
 MEMBERS = {
@@ -92,7 +92,8 @@ DERIVED_NUM = [
 NUM_FEATURES = NUTRIENTS + QUANTITY_COLS + DERIVED_NUM
 CAT_FEATURES = ["pnns_groups_1", "pnns_groups_2", "primary_country", "brand_main"]
 FEATURES = NUM_FEATURES + CAT_FEATURES
-TARGET = "y"  # 1 = ultra işlenmiş (NOVA 4), 0 = NOVA 1–3
+TARGET = "y"  # 1 = az işlenmiş (NOVA 1–3, ilgilenilen sınıf), 0 = ultra işlenmiş (NOVA 4)
+CLASS_NAMES = ["Ultra işlenmiş (NOVA 4)", "Az işlenmiş (NOVA 1–3)"]  # sıra: y = 0, y = 1
 
 # Ek bilgi sütunları (modele girmez, analizde kullanılır)
 AUX_COLS = ["code", "nova_group"]
