@@ -1,13 +1,13 @@
-# Ultra İşlenmiş Gıda Tahmini — Open Food Facts
+# Az İşlenmiş Gıda Tahmini (NOVA 1–3) · Open Food Facts
 
 **FET445 Veri Madenciliği · Final Projesi · Grup: NovaFour**
 
 **Rapor:** `report/…_FET445_ProjectReport.pdf` · **Sunum videosu:** [YouTube bağlantısı eklenecek] · `report/…_FET445_Presentation.mp4`
 
 ## Araştırma sorusu
-Bir gıda ürününün ultra işlenmiş (NOVA 4) olup olmadığı, yalnızca besin değerleri tablosu ve temel etiket bilgileri kullanılarak tahmin edilebilir mi; bu ayrımı en çok hangi özellikler belirler?
+Bir gıda ürününün az işlenmiş (NOVA 1–3) olup olmadığı, yalnızca besin değerleri tablosu ve temel etiket bilgileri kullanılarak tahmin edilebilir mi? Az işlenmiş ürünleri ultra işlenmişlerden en çok hangi özellikler ayırır?
 
-- **Rota:** sınıflandırma (ikili: NOVA 4 = 1, NOVA 1–3 = 0)
+- **Rota:** sınıflandırma (ikili: az işlenmiş NOVA 1–3 = 1, ultra işlenmiş NOVA 4 = 0; ilgilenilen sınıf az işlenmiş ürünler)
 - **Veri:** Open Food Facts tam dökümü; temizlikten sonra 1.086.694 ürün, 21 öznitelik
 
 ## Ekip ve modelleme yolları
