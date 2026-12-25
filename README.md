@@ -2,7 +2,7 @@
 
 **FET445 Veri Madenciliği · Final Projesi · Grup: NovaFour**
 
-**Rapor:** `report/…_FET445_ProjectReport.pdf` · **Sunum videosu:** [YouTube](https://www.youtube.com/watch?v=Y71VNhxqEOs) · `report/…_FET445_Presentation.mp4`
+**Rapor:** `report/…_FET445_ProjectReport.pdf` · **Sunum videosu:** [YouTube](https://www.youtube.com/watch?v=Y71VNhxqEOs) · MP4 video ve veri seti: [Releases v1.0](https://github.com/sumeyyeunver/FET445-NovaFour/releases/tag/v1.0)
 
 ## Araştırma sorusu
 Bir gıda ürününün az işlenmiş (NOVA 1–3) olup olmadığı, yalnızca besin değerleri tablosu ve temel etiket bilgileri kullanılarak tahmin edilebilir mi? Az işlenmiş ürünleri ultra işlenmişlerden en çok hangi özellikler ayırır?
@@ -37,8 +37,8 @@ Her iki üye de aynı kukla modeli (`DummyClassifier`, çoğunluk sınıfı) rap
 ├── models/             # (Git'e yüklenmez) eğitilmiş modeller ve Pipeline önbelleği
 ├── results/            # rapora giren tablolar (CSV)
 ├── figures/            # rapora giren grafikler (PNG)
-├── dataset/            # işlenmiş veri dosyası (off_nova.parquet)
-└── report/             # rapor PDF, PowerPoint sunumu ve sunum videosu (.mp4)
+├── dataset/            # veri seti notu (off_nova.parquet → Releases v1.0)
+└── report/             # rapor PDF ve PowerPoint sunumu (MP4 video → Releases v1.0)
 ```
 
 ## Kurulum
@@ -55,7 +55,7 @@ jupyter lab
 - **Dosya:** `en.openfoodfacts.org.products.csv.gz` (sekmeyle ayrılmış, ~1 GB sıkıştırılmış, ~9 GB açık)
 - **Lisans:** Open Database License (ODbL) 1.0; içerik: Database Contents License
 - **Edinme:** Notebook 1 dosyayı otomatik indirir ve `data/raw/` klasörüne koyar. İndirme tarihi `data/raw/DOWNLOAD_DATE.txt` dosyasına yazılır. Döküm her gece güncellendiği için sonuçlar bu tarihteki sürüme aittir.
-- Ham veri GitHub'a **yüklenmez** (100 MB sınırı). Onun yerine NB1'in ürettiği işlenmiş veri dosyası `dataset/off_nova.parquet` olarak depoda. Notebook'ları ham veriyi indirmeden çalıştırmak için bu dosyayı `data/interim/` klasörüne kopyalayıp NB2'den başlayın.
+- Ham veri GitHub'a **yüklenmez** (100 MB sınırı). Onun yerine NB1'in ürettiği işlenmiş veri dosyası (`off_nova.parquet`, 43 MB) deponun [Releases v1.0](https://github.com/sumeyyeunver/FET445-NovaFour/releases/tag/v1.0) bölümünde. Notebook'ları ham veriyi indirmeden çalıştırmak için bu dosyayı `data/interim/` klasörüne kopyalayıp NB2'den başlayın.
 
 ## Sonuçları yeniden üretme
 Notebook'ları `notebooks/` klasöründen **sırayla** ve her birini baştan sona (**Kernel → Restart Kernel and Run All Cells**) çalıştırın:
